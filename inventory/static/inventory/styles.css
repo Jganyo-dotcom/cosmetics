@@ -1,0 +1,97 @@
+#home-page-container {
+    display: flex;               /* arrange items horizontally */
+    justify-content: space-around; /* spread them out evenly */
+    align-items: center;         /* align them vertically */
+    background-color: #f8f8f8;   /* light background */
+    padding: 15px;               /* space around */
+    border-bottom: 2px solid #ddd; /* subtle border at the bottom */
+  }
+  
+  #home-page-container > div {
+    font-size: 18px;             /* text size */
+    font-weight: bold;           /* make text bold */
+    color: #333;                 /* dark gray text */
+    cursor: pointer;             /* pointer on hover */
+    transition: color 0.3s ease;
+  }
+  
+  #home-page-container > div:hover {
+    color: #007BFF;              /* blue on hover */
+  }
+
+
+  #divlink {
+    display: flex;                /* arrange links horizontally */
+    justify-content: center;      /* center horizontally */
+    align-items: center;          /* center vertically */
+    gap: 20px;                    /* space between buttons */
+    margin-top: 100px;            /* push down from the top */
+  }
+  
+  #divlink a {
+    text-decoration: none;        /* remove underline */
+    font-size: 18px;              /* text size */
+    font-weight: bold;
+    color: white;                 /* text color */
+    background: linear-gradient(135deg, #007BFF, #00C6FF); /* gradient */
+    padding: 12px 25px;           /* button padding */
+    border-radius: 30px;          /* rounded pill shape */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* subtle shadow */
+    transition: transform 0.2s, box-shadow 0.2s, background 0.3s;
+  }
+  
+  #divlink a:hover {
+    transform: translateY(-3px);  /* slight lift */
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    background: linear-gradient(135deg, #0056b3, #0096c7); /* darker gradient */
+  }
+
+
+  .form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh; /* pushes form into middle of screen */
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    width: 300px;
+  }
+  
+  form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  form input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+  }
+  
+  form button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: linear-gradient(135deg, #007BFF, #00C6FF);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  form button:hover {
+    background: linear-gradient(135deg, #0056b3, #0096c7);
+  }
+
+  
+  
+  
+  

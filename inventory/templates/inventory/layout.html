@@ -1,0 +1,26 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="{% static 'inventory/styles.css' %}" rel="stylesheet">
+    <title>{% block title %}Inventory Records{% endblock %}</title>
+</head>
+<body>
+    <div id="home-page-container">
+        <div id="divone">Viewgoods</div> <div id="divtwo">view creams</div>  <div id="divthree">view all</div>
+    </div>
+    {% if user.is_authenticated %}
+            <div>THIS IS WHERE THE options WIlL SHOW UP </div>
+         {% else %}
+         <div id="divlink">
+            <a id="linkone" href="{% url 'login' %}">login</a>
+            <a id="linktwo" href="{% url 'register' %}">register</a>
+        </div>
+    {% endif %}   
+{% block body %}
+{% endblock %}         
+</body>
+</html>
